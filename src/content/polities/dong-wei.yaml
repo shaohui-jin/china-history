@@ -1,0 +1,15 @@
+id: dong-wei
+name: 东魏
+aliases:
+  - 元魏
+span:
+  from:
+    year: 534
+  to:
+    year: 550
+order: 46
+period: imperial-early
+note: 高欢拥立元善见为帝，都邺城。高欢以丞相执掌实权，孝静帝仅守虚位。550 年高洋代魏建齐，东魏亡。
+coexistedWith:
+  - xi-wei
+  - nan-liang

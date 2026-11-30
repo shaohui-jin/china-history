@@ -1,0 +1,15 @@
+id: xi-wei
+name: 西魏
+aliases:
+  - 元魏
+span:
+  from:
+    year: 534
+  to:
+    year: 557
+order: 47
+period: imperial-early
+note: 宇文泰拥立元宝炬为帝，都长安。行六官、创府兵、颁六条诏书，为北周所承。557 年宇文觉代魏建周，西魏亡。
+coexistedWith:
+  - dong-wei
+  - nan-liang

@@ -606,10 +606,10 @@
 | 456 | 加入 WTO | 2001 | 政治 | ★ 已做 |
 | 457 | 北京奥运会 | 2008 | 文化 | ★ 已做 |
 | 458 | 汶川地震 | 2008 | 灾异 | ★ 已做 |
-| 459 | 全面建成小康社会 | 2021 | 政治 | 未做 |
-| 460 | 脱贫攻坚完成 | 2020 | 政治 | 未做 |
-| 461 | 高速铁路网建成 | 21 世纪 | 科技 | 未做 |
-| 462 | 载人航天与空间站 | 2003 – 2022 | 科技 | 未做 |
+| 459 | 全面建成小康社会 | 2021 | 政治 | ★ 已做 |
+| 460 | 脱贫攻坚完成 | 2020 | 政治 | ★ 已做 |
+| 461 | 高速铁路网建成 | 21 世纪 | 科技 | ★ 已做 |
+| 462 | 载人航天与空间站 | 2003 – 2022 | 科技 | ★ 已做 |
 | 463 | 新冠疫情 | 2020 – 2022 | 灾异 | 未做 |
 | 464 | 数字经济与移动支付 | 21 世纪 | 科技 | 未做 |
 
@@ -828,6 +828,10 @@
 | 加入 WTO | 加入 WTO | `zhonghua-renmin-gongheguo-rushi` |
 | 北京奥运会 | 北京奥运会 | `zhonghua-renmin-gongheguo-beijing-aoyunhui` |
 | 汶川地震 | 汶川地震 | `zhonghua-renmin-gongheguo-wenchuan-dizhen` |
+| 脱贫攻坚完成 | 脱贫攻坚完成 | `zhonghua-renmin-gongheguo-tuopin-gongjian` |
+| 全面建成小康社会 | 全面建成小康社会 | `zhonghua-renmin-gongheguo-xiaokang-shehui` |
+| 高速铁路网建成 | 高速铁路网建成 | `zhonghua-renmin-gongheguo-gaotie` |
+| 载人航天与空间站 | 载人航天与空间站 | `zhonghua-renmin-gongheguo-zairen-hangtian` |
 | 大禹治水 | 大禹治水 | `chuanshuo-shidai-dayu-zhishui` |
 | 涂山大会 | 涂山大会 | `chuanshuo-shidai-tushan-dahui` |
 | 启继禹位·家天下 | 启继禹位·家天下 | `xianqin-qi-jian-yuwei` |

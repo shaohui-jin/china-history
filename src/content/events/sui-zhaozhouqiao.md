@@ -11,7 +11,9 @@ polityIds:
   - sui
 categories:
   - science
-participants: []
+participants:
+  - personId: sui-li-chun
+    role: leader
 significance: 4
 summary: 大业年间（605–618），工匠李春在赵州（今河北赵县）洨河上建成安济桥（俗称赵州桥）。桥为单孔敞肩石拱桥，主拱跨度 37.02 米，弧矢仅 7.23 米；大拱两肩各开两个小拱，「以杀怒水之荡突」，既泄洪又减重。唐张嘉贞《安济桥铭》称「制造奇特，人不知其所以为」。此桥历经一千四百余年，至今仍在使用，是世界上现存最早、保存最完整的敞肩石拱桥。
 sources:

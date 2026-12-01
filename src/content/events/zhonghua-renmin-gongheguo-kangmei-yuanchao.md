@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - military
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-mao-zedong
+    role: leader
 significance: 5
 summary: 1950 年 6 月朝鲜战争爆发，美国第七舰队进入台湾海峡。10 月 19 日，中国人民志愿军入朝。经五次战役，战线稳定在三八线附近。1953 年 7 月 27 日，《朝鲜停战协定》在板门店签字。中国以「抗美援朝、保家卫国」为号召，付出了重大伤亡，但使东北边境得以安定，并由此获得苏联的大规模工业援助。
 sources:

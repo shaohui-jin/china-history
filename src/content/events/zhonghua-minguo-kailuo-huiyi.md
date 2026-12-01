@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-minguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-minguo-chiang-kai-shek
+    role: leader
 significance: 5
 summary: 1943 年 11 月 22 日至 26 日，罗斯福、丘吉尔、蒋介石在开罗举行会议，讨论对日作战与战后安排。12 月 1 日发表《开罗宣言》，宣布「三国之宗旨，在剥夺日本自从一九一四年第一次世界大战开始后在太平洋上所夺得或占领之一切岛屿」，「使日本所窃取于中国之领土，例如东北四省、台湾、澎湖列岛等，归还中华民国」，并「使朝鲜自由独立」。这是中国首次以大国身份参与战后秩序的设计。
 sources:

@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-deng-xiaoping
+    role: leader
 significance: 5
 summary: 1978 年 12 月，中共十一届三中全会决定「把全党工作的着重点转移到社会主义现代化建设上来」，确立「解放思想、实事求是」的思想路线，改革由此启动。农村推行家庭联产承包责任制，城市进行国有企业改革，1980 年设立深圳等经济特区，1992 年邓小平南方谈话后确立「社会主义市场经济」的改革目标。这一进程使中国从计划经济转向市场经济，GDP 与人民生活水平大幅提高。
 sources:

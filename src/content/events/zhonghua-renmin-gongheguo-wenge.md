@@ -10,7 +10,13 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-mao-zedong
+    role: leader
+  - personId: zhonghua-renmin-gongheguo-zhou-enlai
+    role: participant
+  - personId: zhonghua-renmin-gongheguo-deng-xiaoping
+    role: victim
 significance: 5
 summary: 1966 年 5 月，中央政治局扩大会议通过《五一六通知》；8 月，八届十一中全会通过《关于无产阶级文化大革命的决定》（十六条），运动全面展开。此后的十年间，红卫兵运动、大串连、造反夺权、武斗、上山下乡、批林批孔、反击右倾翻案风等接连发生，各级党政机关一度瘫痪，大批干部、知识分子、群众遭受迫害。1976 年 10 月，「四人帮」被粉碎，文革结束。
 sources:

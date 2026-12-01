@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-minguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-minguo-chiang-kai-shek
+    role: leader
 significance: 5
 summary: 1927 年 4 月 12 日，蒋介石在上海发动「清党」，缴除工人纠察队武装，随后大规模搜捕与处决共产党员及工农群众。4 月 18 日，南京国民政府成立，与武汉国民政府对峙。此后广东、江苏、浙江等省相继清党；7 月 15 日，武汉的汪精卫集团亦「分共」。第一次国共合作彻底破裂，国民革命失败，中国进入十年内战。
 sources:

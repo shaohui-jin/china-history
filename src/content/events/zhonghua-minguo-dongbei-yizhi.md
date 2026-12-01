@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-minguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-minguo-zhang-xueliang
+    role: leader
 significance: 4
 summary: 1928 年 6 月 4 日，张作霖在皇姑屯被日本关东军炸死。其子张学良主政东北。日本多方阻挠其与南京合作，张学良「以国家统一为重」，于 12 月 29 日通电全国，宣布东三省「一律悬挂青天白日旗，服从国民政府」。至此，北洋政府在形式上终结，国民政府在名义上统一全国，史称「东北易帜」。
 sources:

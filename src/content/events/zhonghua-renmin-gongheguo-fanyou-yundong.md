@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-mao-zedong
+    role: leader
 significance: 4
 summary: 1957 年 4 月，中共中央发布《关于整风运动的指示》，整风的对象本为党内的官僚主义、宗派主义、主观主义，并「欢迎」非党员参加。5 月起，党外人士的批评迅速尖锐化。6 月 8 日，《人民日报》发表《这是为什么？》，运动转向「反击右派进攻」。至 1958 年夏，全国被划为「右派分子」者约五十五万人。1978 年后，绝大多数被「改正」。
 sources:

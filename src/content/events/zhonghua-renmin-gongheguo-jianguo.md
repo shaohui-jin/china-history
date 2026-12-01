@@ -10,7 +10,11 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-mao-zedong
+    role: leader
+  - personId: zhonghua-renmin-gongheguo-zhou-enlai
+    role: participant
 significance: 5
 summary: 1949 年 9 月 21 日至 30 日，中国人民政治协商会议第一届全体会议在北平召开，通过《共同纲领》（起临时宪法作用），选举毛泽东为中央人民政府主席。10 月 1 日，毛泽东在天安门城楼宣告中华人民共和国中央人民政府成立。同日升起五星红旗，奏《义勇军进行曲》。10 月 1 日由此成为国庆日。
 sources:

@@ -11,7 +11,9 @@ polityIds:
 categories:
   - political
   - military
-participants: []
+participants:
+  - personId: zhonghua-minguo-chiang-kai-shek
+    role: leader
 significance: 4
 summary: 1941 年 1 月 4 日，新四军军部及皖南部队九千余人奉令北移，由泾县云岭出发。6 日行至茂林地区，遭第三战区顾祝同部七个师八万余人包围。新四军奋战七昼夜，至 14 日阵地全部失守。军长叶挺赴国民党军处谈判时被扣，副军长项英、政治部主任袁国平、参谋长周子昆等牺牲。此即皖南事变。此后中共重建新四军军部，国共关系进入长期紧张。
 sources:

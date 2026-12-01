@@ -10,6 +10,9 @@ polityIds:
   - ming
 categories:
   - science
+participants:
+  - personId: ming-song-yingxing
+    role: leader
 significance: 4
 summary: 崇祯十年（1637）刊行，宋应星著。全书十八卷，涵盖谷物、纺织、染色、制盐、制糖、陶瓷、冶铸、舟车、锤锻、造纸、五金、兵器、珠玉等，是中国古代最系统的手工业技术百科全书。「卷分前后，乃贵五谷而贱金玉之义」。
 sources:

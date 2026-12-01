@@ -11,6 +11,9 @@ polityIds:
 categories:
   - science
   - culture
+participants:
+  - personId: ming-xu-xia-ke
+    role: leader
 significance: 4
 summary: 徐弘祖（1587–1641）自二十二岁起游历三十余年，「不治装，不裹粮」，「凌绝壁，冒丛箐」。其贡献不在游历本身，而在方法论：对喀斯特地貌的系统观察（《滇游日记》）、对长江源头的实地追溯（纠正「岷山导江」旧说）。他是中国古代罕见的实证地理学家。
 sources:

@@ -11,6 +11,9 @@ polityIds:
 categories:
   - science
   - culture
+participants:
+  - personId: ming-li-shizhen
+    role: leader
 significance: 4
 summary: 李时珍自嘉靖三十一年起编纂，万历六年成书，「岁历三十稔，书考八百余家，稿凡三易」。全书五十二卷，收药一千八百九十二种（新增三百七十四种），按「析族区类，振纲分目」的方法分为十六部。是中国古代最系统的药物学著作。
 sources:

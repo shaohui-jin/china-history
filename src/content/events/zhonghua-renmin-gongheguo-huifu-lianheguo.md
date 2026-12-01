@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-qiao-guanhua
+    role: leader
 significance: 4
 summary: 1971 年 10 月 25 日，联合国大会以 76 票赞成、35 票反对、17 票弃权通过第 2758（XXVI）号决议，「恢复中华人民共和国的一切权利，承认她的政府的代表为中国在联合国组织的唯一合法代表」，并把「蒋介石的代表」从联合国及其所属机构中驱逐。中国由此恢复安理会常任理事国席位。美国此前的「双重代表权」方案失败。11 月，中国代表团首次出席联大。
 sources:

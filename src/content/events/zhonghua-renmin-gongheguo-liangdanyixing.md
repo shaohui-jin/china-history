@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - science
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-qian-xuesen
+    role: leader
 significance: 5
 summary: 1964 年 10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功。1967 年 6 月 17 日，第一颗氢弹爆炸成功（距原子弹仅两年八个月）。1970 年 4 月 24 日，第一颗人造卫星「东方红一号」发射成功。三项成就合称「两弹一星」。此前的 1960 年苏联撤走全部专家，中国被迫独立研制，参与者包括钱学森、邓稼先、钱三强、郭永怀等。
 sources:

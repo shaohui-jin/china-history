@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-yuan-longping
+    role: participant
 significance: 5
 summary: 2015 年 11 月，中共中央、国务院发布《关于打赢脱贫攻坚战的决定》，提出到 2020 年「现行标准下农村贫困人口实现脱贫，贫困县全部摘帽」，「不愁吃、不愁穿，义务教育、基本医疗和住房安全有保障」。经五年攻坚，2020 年 11 月，全国 832 个贫困县全部摘帽，现行标准下近一亿农村贫困人口脱贫。2021 年 2 月，全国脱贫攻坚总结表彰大会宣布「脱贫攻坚战取得全面胜利」。
 sources:

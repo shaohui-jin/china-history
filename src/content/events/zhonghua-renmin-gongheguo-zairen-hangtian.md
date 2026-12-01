@@ -10,7 +10,11 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - science
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-yang-liwei
+    role: leader
+  - personId: zhonghua-renmin-gongheguo-qian-xuesen
+    role: participant
 significance: 4
 summary: 2003 年 10 月 15 日，神舟五号载人飞船发射成功，航天员杨利伟在轨飞行 14 圈、21 小时 23 分后安全着陆，中国成为世界上第三个独立掌握载人航天技术的国家。此后经神舟六号（2005，两人多天）、神舟七号（2008，出舱）、天宫一号（2011）、天和核心舱（2021）等节点，2022 年中国空间站全面建成，形成「T」字构型。这一工程自 1992 年立项，历时三十年。
 sources:

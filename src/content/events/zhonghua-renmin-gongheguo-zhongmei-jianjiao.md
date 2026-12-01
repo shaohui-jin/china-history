@@ -10,7 +10,13 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-mao-zedong
+    role: leader
+  - personId: zhonghua-renmin-gongheguo-zhou-enlai
+    role: participant
+  - personId: zhonghua-renmin-gongheguo-qiao-guanhua
+    role: participant
 significance: 4
 summary: 1971 年 7 月，基辛格秘密访华；1972 年 2 月 21 日至 28 日，尼克松访华，2 月 28 日发表《中美联合公报》（上海公报），「美国认识到，在台湾海峡两边的所有中国人都认为只有一个中国，台湾是中国的一部分」。1978 年 12 月，双方发表建交公报；1979 年 1 月 1 日，中美正式建立外交关系。美国同时与台湾当局「断交、废约、撤军」。
 sources:

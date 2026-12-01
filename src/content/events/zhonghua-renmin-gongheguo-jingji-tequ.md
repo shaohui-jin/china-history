@@ -10,7 +10,11 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - institution
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-deng-xiaoping
+    role: leader
+  - personId: zhonghua-renmin-gongheguo-yuan-geng
+    role: participant
 significance: 4
 summary: 1980 年 8 月 26 日，全国人大常委会批准《广东省经济特区条例》，在深圳、珠海、汕头设置经济特区（厦门特区于同年 10 月批准）。特区以引进外资、发展外向型经济为核心，企业所得税率为 15%。1984 年，邓小平视察深圳、珠海、厦门，题词「深圳的发展和经验证明，我们建立经济特区的政策是正确的」，此后开放 14 个沿海城市。深圳由一个小镇发展为千万人口的现代化城市。
 sources:

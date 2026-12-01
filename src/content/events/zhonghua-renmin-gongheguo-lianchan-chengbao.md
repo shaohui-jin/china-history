@@ -10,7 +10,9 @@ polityIds:
   - zhonghua-renmin-gongheguo
 categories:
   - institution
-participants: []
+participants:
+  - personId: zhonghua-renmin-gongheguo-wan-li
+    role: leader
 significance: 5
 summary: 1978 年 11 月，安徽凤阳小岗村 18 户农民签订「大包干」契约，将土地分到户，按约定上交国家与集体。此后家庭联产承包责任制在安徽、四川等地推广。1982 年中央一号文件肯定「包产到户」的社会主义性质，1983 年中央一号文件称其为「我国农民的伟大创造」。至 1984 年，全国 99% 的生产队实行了承包制；同年人民公社体制被撤销，改为乡、村建制。
 sources:

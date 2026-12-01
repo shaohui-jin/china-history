@@ -56,9 +56,54 @@ const activeLane = computed(
   () => props.lanes.find((l) => l.id === activeLaneId.value) ?? null,
 );
 
+/* ---------------- 类型筛选 ---------------- */
+
+/**
+ * 事件类型的中文标签。
+ *
+ * 顺序与 src/content.config.ts 的 EVENT_CATEGORIES 一致，
+ * 但这里写成常量表而非从 schema 导入：schema 是构建期模块，
+ * 客户端组件不应依赖它，否则会把内容集合带进浏览器包。
+ * 两侧不一致时由 check-depth / validate 发现不了，靠这条注释提醒。
+ */
+const CATEGORY_LABELS: Record<string, string> = {
+  political: '政治',
+  military: '军事',
+  institution: '制度',
+  culture: '文化',
+  science: '科技',
+  disaster: '灾异',
+};
+
+/**
+ * 只列出当前政权下确实出现过的类型。
+ *
+ * 为什么动态算而不写死六类：一个只收政治事件的政权，若显示
+ * 「军事 0」按钮，点下去是空列表，属于无效交互。
+ */
+const availableCategories = computed(() => {
+  const seen = new Set<string>();
+  for (const it of props.items) {
+    if (it.laneId !== activeLaneId.value) continue;
+    for (const c of it.categories) seen.add(c);
+  }
+  return Object.entries(CATEGORY_LABELS)
+    .filter(([key]) => seen.has(key))
+    .map(([key, label]) => ({ key, label }));
+});
+
+/** 空串表示不限类型。 */
+const activeCategory = ref<string>('');
+
+/** 切换政权时清空类型：新区权未必有该类型，留着会出现空列表。 */
+watch(activeLaneId, () => {
+  activeCategory.value = '';
+});
+
 const laneItems = computed(() =>
   props.items
     .filter((it) => it.laneId === activeLaneId.value)
+    .filter((it) => !activeCategory.value || it.categories.includes(activeCategory.value))
     .sort((a, b) => a.year - b.year),
 );
 
@@ -478,6 +523,39 @@ onMounted(() => {
         <span class="num u-ui lay-b__count">{{ laneItems.length }} 条</span>
       </div>
 
+      <!--
+        类型筛选。与上方的政权标签条并列，但语义不同：
+        政权是「看哪一朝」，类型是「看哪一类事」。
+        仅在当前政权有超过一种类型时出现，避免单类型政权下出现无意义的单按钮。
+      -->
+      <div
+        v-if="availableCategories.length > 1"
+        class="lay-b__cats"
+        role="group"
+        aria-label="事件类型"
+      >
+        <button
+          type="button"
+          class="lay-b__cat"
+          :class="{ 'lay-b__cat--active': activeCategory === '' }"
+          :aria-pressed="activeCategory === ''"
+          @click="activeCategory = ''"
+        >
+          全部
+        </button>
+        <button
+          v-for="c in availableCategories"
+          :key="c.key"
+          type="button"
+          class="lay-b__cat"
+          :class="{ 'lay-b__cat--active': activeCategory === c.key }"
+          :aria-pressed="activeCategory === c.key"
+          @click="activeCategory = activeCategory === c.key ? '' : c.key"
+        >
+          {{ c.label }}
+        </button>
+      </div>
+
       <p v-if="!laneItems.length" class="lay-b__empty u-ui">该政权暂无收录事件。</p>
 
       <template v-else>
@@ -609,6 +687,45 @@ onMounted(() => {
   height: 0.5rem;
   border-radius: 1px;
   flex: none;
+}
+
+/* ---------- 类型筛选 ---------- */
+
+/*
+ * 与政权标签条的区别是有意做出来的：
+ * 政权条是「主选择」，用下划线 + 加粗；类型条是「次筛选」，
+ * 用小一号的胶囊形，视觉上退一层，避免两条横条抢注意力。
+ */
+.lay-b__cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  padding: 0 var(--sp-2) var(--sp-3);
+}
+
+.lay-b__cat {
+  padding: 0 var(--sp-2);
+  min-height: var(--control-sm);
+  line-height: var(--control-lh);
+  border: 1px solid var(--color-rule);
+  border-radius: 999px;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-size: var(--fs-2xs);
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+
+.lay-b__cat:hover {
+  color: var(--color-ink-strong);
+  border-color: var(--color-ink-muted);
+}
+
+.lay-b__cat--active {
+  color: var(--color-paper);
+  background: var(--color-ink-strong);
+  border-color: var(--color-ink-strong);
 }
 
 /* ---------- 舞台 ---------- */

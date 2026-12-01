@@ -10,7 +10,9 @@ polityIds:
   - tang
 categories:
   - military
-participants: []
+participants:
+  - personId: tang-liu-ren-gui
+    role: leader
 significance: 4
 summary: 龙朔三年（663）八月，唐将刘仁轨率水军与倭国（日本）、百济复国军战于白江口（今韩国锦江入海口）。唐军以八千人、战船一百七十艘，四战四捷，焚倭舟四百艘，「烟焰涨天，海水皆赤」。倭军大溃，百济复国运动失败。此役是中日历史上第一次大规模正面交锋，此后日本近千年未再向朝鲜半岛用兵，转而大规模派遣遣唐使。
 sources:

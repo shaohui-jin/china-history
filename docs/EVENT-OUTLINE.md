@@ -594,11 +594,11 @@
 | 444 | 三年困难时期 | 1959 – 1961 | 灾异 | ★ 已做 |
 | 445 | 中苏关系破裂 | 1960 | 政治 | ★ 已做 |
 | 446 | 两弹一星 | 1964 – 1970 | 科技 | ★ 已做 |
-| 447 | 文化大革命 | 1966 – 1976 | 政治 | 未做 |
-| 448 | 中美建交 | 1972 | 政治 | 未做 |
-| 449 | 恢复联合国席位 | 1971 | 政治 | 未做 |
-| 450 | 改革开放 | 1978 | 政治 | 未做 |
-| 451 | 家庭联产承包责任制 | 1978 | 制度 | 未做 |
+| 447 | 文化大革命 | 1966 – 1976 | 政治 | ★ 已做 |
+| 448 | 中美建交 | 1972 | 政治 | ★ 已做 |
+| 449 | 恢复联合国席位 | 1971 | 政治 | ★ 已做 |
+| 450 | 改革开放 | 1978 | 政治 | ★ 已做 |
+| 451 | 家庭联产承包责任制 | 1978 | 制度 | ★ 已做 |
 | 452 | 经济特区设立 | 1980 | 制度 | 未做 |
 | 453 | 一国两制与中英联合声明 | 1984 | 政治 | 未做 |
 | 454 | 香港回归 | 1997 | 政治 | 未做 |
@@ -816,6 +816,11 @@
 | 三年困难时期 | 三年困难时期 | `zhonghua-renmin-gongheguo-sannian-kunnan` |
 | 中苏关系破裂 | 中苏关系破裂 | `zhonghua-renmin-gongheguo-zhongsu-polie` |
 | 两弹一星 | 两弹一星 | `zhonghua-renmin-gongheguo-liangdanyixing` |
+| 文化大革命 | 文化大革命 | `zhonghua-renmin-gongheguo-wenge` |
+| 恢复联合国席位 | 恢复联合国席位 | `zhonghua-renmin-gongheguo-huifu-lianheguo` |
+| 中美建交 | 中美建交 | `zhonghua-renmin-gongheguo-zhongmei-jianjiao` |
+| 改革开放 | 改革开放 | `zhonghua-renmin-gongheguo-gaige-kaifang` |
+| 家庭联产承包责任制 | 家庭联产承包责任制 | `zhonghua-renmin-gongheguo-lianchan-chengbao` |
 | 大禹治水 | 大禹治水 | `chuanshuo-shidai-dayu-zhishui` |
 | 涂山大会 | 涂山大会 | `chuanshuo-shidai-tushan-dahui` |
 | 启继禹位·家天下 | 启继禹位·家天下 | `xianqin-qi-jian-yuwei` |

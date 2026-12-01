@@ -11,6 +11,9 @@ polityIds:
 categories:
   - military
   - political
+participants:
+  - personId: qing-zuo-zongtang
+    role: leader
 significance: 5
 summary: 同治年间阿古柏据新疆，沙俄占伊犁。光绪元年（1875）左宗棠督办新疆军务，定「先平北路，次及南路，缓进急战」之策。三年克乌鲁木齐，四年复喀什噶尔。十年（1884）新疆建省。这是一次在财政极端困难下完成的远征。
 sources:

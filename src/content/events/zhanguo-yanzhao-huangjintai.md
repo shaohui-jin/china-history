@@ -12,7 +12,9 @@ polityIds:
   - zhanguo
 categories:
   - political
-participants: []
+participants:
+  - personId: zhanguo-yanzhaowang
+    role: leader
 significance: 4
 summary: 前 314 年，燕国内乱，齐宣王乘机伐燕，「毁其宗庙，迁其重器」。燕昭王即位后，「卑身厚币，以招贤者」，往见郭隗问「以国报雠」之策。郭隗以「五百金买马骨」为喻，建议「王必欲致士，先从隗始」。昭王遂「为隗筑宫而师之」。于是「乐毅自魏往，邹衍自齐往，剧辛自赵往，士争凑燕」。二十八年后，乐毅率五国之兵破齐，几亡齐国。
 sources:

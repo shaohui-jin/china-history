@@ -10,7 +10,9 @@ polityIds:
   - chunqiu
 categories:
   - institution
-participants: []
+participants:
+  - personId: chunqiu-zichan
+    role: leader
 significance: 4
 summary: 昭公六年（前 536），郑国执政子产把成文法铸于鼎上，公之于众，是为「铸刑书」。晋国大夫叔向致书反对，主张「先王议事以制，不为刑辟，惧民之有争心也」。子产复信只答一句：「吾以救世也。」此事件标志着中国法律从「秘密法」走向「公开法」，从「以礼断案」走向「据法断罪」，是「礼治」向「法治」转折的标志。
 sources:

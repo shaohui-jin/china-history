@@ -1,0 +1,14 @@
+id: chuanshuo-shidai
+name: 传说时代
+aliases:
+  - 五帝时代
+  - 上古
+span:
+  from:
+    year: -3000
+  to:
+    year: -2070
+order: 0
+period: pre-imperial
+note: 约前 3000 至前 2070 年，即传统所称的「五帝」时期，下接夏。此段无当时文字，材料主要来自《史记·五帝本纪》《尚书》《逸周书》等后世追述与考古发现，纪年与人物多属传说，学界对其史料价值有不同判断。设立此政权，只是为早于夏代的事件提供一个归属，不表示承认其为信史。
+coexistedWith: []

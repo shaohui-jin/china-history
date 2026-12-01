@@ -603,9 +603,9 @@
 | 453 | 一国两制与中英联合声明 | 1984 | 政治 | ★ 已做 |
 | 454 | 香港回归 | 1997 | 政治 | ★ 已做 |
 | 455 | 澳门回归 | 1999 | 政治 | ★ 已做 |
-| 456 | 加入 WTO | 2001 | 政治 | 未做 |
-| 457 | 北京奥运会 | 2008 | 文化 | 未做 |
-| 458 | 汶川地震 | 2008 | 灾异 | 未做 |
+| 456 | 加入 WTO | 2001 | 政治 | ★ 已做 |
+| 457 | 北京奥运会 | 2008 | 文化 | ★ 已做 |
+| 458 | 汶川地震 | 2008 | 灾异 | ★ 已做 |
 | 459 | 全面建成小康社会 | 2021 | 政治 | 未做 |
 | 460 | 脱贫攻坚完成 | 2020 | 政治 | 未做 |
 | 461 | 高速铁路网建成 | 21 世纪 | 科技 | 未做 |
@@ -825,6 +825,9 @@
 | 一国两制与中英联合声明 | 一国两制与中英联合声明 | `zhonghua-renmin-gongheguo-yiguoliangzhi` |
 | 香港回归 | 香港回归 | `zhonghua-renmin-gongheguo-xianggang-huigui` |
 | 澳门回归 | 澳门回归 | `zhonghua-renmin-gongheguo-aomen-huigui` |
+| 加入 WTO | 加入 WTO | `zhonghua-renmin-gongheguo-rushi` |
+| 北京奥运会 | 北京奥运会 | `zhonghua-renmin-gongheguo-beijing-aoyunhui` |
+| 汶川地震 | 汶川地震 | `zhonghua-renmin-gongheguo-wenchuan-dizhen` |
 | 大禹治水 | 大禹治水 | `chuanshuo-shidai-dayu-zhishui` |
 | 涂山大会 | 涂山大会 | `chuanshuo-shidai-tushan-dahui` |
 | 启继禹位·家天下 | 启继禹位·家天下 | `xianqin-qi-jian-yuwei` |

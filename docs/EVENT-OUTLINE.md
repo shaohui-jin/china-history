@@ -590,10 +590,10 @@
 | 440 | 第一个五年计划 | 1953 | 制度 | ★ 已做 |
 | 441 | 社会主义改造完成 | 1956 | 制度 | ★ 已做 |
 | 442 | 反右运动 | 1957 | 政治 | ★ 已做 |
-| 443 | 大跃进 | 1958 | 政治 | 未做 |
-| 444 | 三年困难时期 | 1959 – 1961 | 灾异 | 未做 |
-| 445 | 中苏关系破裂 | 1960 | 政治 | 未做 |
-| 446 | 两弹一星 | 1964 – 1970 | 科技 | 未做 |
+| 443 | 大跃进 | 1958 | 政治 | ★ 已做 |
+| 444 | 三年困难时期 | 1959 – 1961 | 灾异 | ★ 已做 |
+| 445 | 中苏关系破裂 | 1960 | 政治 | ★ 已做 |
+| 446 | 两弹一星 | 1964 – 1970 | 科技 | ★ 已做 |
 | 447 | 文化大革命 | 1966 – 1976 | 政治 | 未做 |
 | 448 | 中美建交 | 1972 | 政治 | 未做 |
 | 449 | 恢复联合国席位 | 1971 | 政治 | 未做 |
@@ -812,6 +812,10 @@
 | 第一个五年计划 | 第一个五年计划 | `zhonghua-renmin-gongheguo-yiwu-jihua` |
 | 社会主义改造完成 | 社会主义改造完成 | `zhonghua-renmin-gongheguo-shehuizhuyi-gaizao` |
 | 反右运动 | 反右运动 | `zhonghua-renmin-gongheguo-fanyou-yundong` |
+| 大跃进 | 大跃进 | `zhonghua-renmin-gongheguo-dajingjin` |
+| 三年困难时期 | 三年困难时期 | `zhonghua-renmin-gongheguo-sannian-kunnan` |
+| 中苏关系破裂 | 中苏关系破裂 | `zhonghua-renmin-gongheguo-zhongsu-polie` |
+| 两弹一星 | 两弹一星 | `zhonghua-renmin-gongheguo-liangdanyixing` |
 | 大禹治水 | 大禹治水 | `chuanshuo-shidai-dayu-zhishui` |
 | 涂山大会 | 涂山大会 | `chuanshuo-shidai-tushan-dahui` |
 | 启继禹位·家天下 | 启继禹位·家天下 | `xianqin-qi-jian-yuwei` |

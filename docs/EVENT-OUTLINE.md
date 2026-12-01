@@ -599,10 +599,10 @@
 | 449 | 恢复联合国席位 | 1971 | 政治 | ★ 已做 |
 | 450 | 改革开放 | 1978 | 政治 | ★ 已做 |
 | 451 | 家庭联产承包责任制 | 1978 | 制度 | ★ 已做 |
-| 452 | 经济特区设立 | 1980 | 制度 | 未做 |
-| 453 | 一国两制与中英联合声明 | 1984 | 政治 | 未做 |
-| 454 | 香港回归 | 1997 | 政治 | 未做 |
-| 455 | 澳门回归 | 1999 | 政治 | 未做 |
+| 452 | 经济特区设立 | 1980 | 制度 | ★ 已做 |
+| 453 | 一国两制与中英联合声明 | 1984 | 政治 | ★ 已做 |
+| 454 | 香港回归 | 1997 | 政治 | ★ 已做 |
+| 455 | 澳门回归 | 1999 | 政治 | ★ 已做 |
 | 456 | 加入 WTO | 2001 | 政治 | 未做 |
 | 457 | 北京奥运会 | 2008 | 文化 | 未做 |
 | 458 | 汶川地震 | 2008 | 灾异 | 未做 |
@@ -821,6 +821,10 @@
 | 中美建交 | 中美建交 | `zhonghua-renmin-gongheguo-zhongmei-jianjiao` |
 | 改革开放 | 改革开放 | `zhonghua-renmin-gongheguo-gaige-kaifang` |
 | 家庭联产承包责任制 | 家庭联产承包责任制 | `zhonghua-renmin-gongheguo-lianchan-chengbao` |
+| 经济特区设立 | 经济特区设立 | `zhonghua-renmin-gongheguo-jingji-tequ` |
+| 一国两制与中英联合声明 | 一国两制与中英联合声明 | `zhonghua-renmin-gongheguo-yiguoliangzhi` |
+| 香港回归 | 香港回归 | `zhonghua-renmin-gongheguo-xianggang-huigui` |
+| 澳门回归 | 澳门回归 | `zhonghua-renmin-gongheguo-aomen-huigui` |
 | 大禹治水 | 大禹治水 | `chuanshuo-shidai-dayu-zhishui` |
 | 涂山大会 | 涂山大会 | `chuanshuo-shidai-tushan-dahui` |
 | 启继禹位·家天下 | 启继禹位·家天下 | `xianqin-qi-jian-yuwei` |

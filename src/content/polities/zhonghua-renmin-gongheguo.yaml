@@ -1,0 +1,14 @@
+id: zhonghua-renmin-gongheguo
+name: 中华人民共和国
+aliases:
+  - 新中国
+  - 当代中国
+span:
+  from:
+    year: 1949
+  to:
+    year: 2026
+order: 200
+period: republican
+note: 1949 年 10 月 1 日成立，首都北京。1954 年颁布第一部宪法，确立人民代表大会制度。政治体制为中国共产党领导的多党合作与政治协商制度、民族区域自治制度。经济体制经 1956 年社会主义改造、1978 年改革开放两大转折。此处 span 的下限取本站内容覆盖的年份。
+coexistedWith: []

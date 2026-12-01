@@ -10,7 +10,9 @@ polityIds:
   - zhanguo
 categories:
   - culture
-participants: []
+participants:
+  - personId: zhanguo-quyuan
+    role: victim
 significance: 4
 summary: 楚顷襄王二十一年（前 278），秦将白起攻破楚都郢，楚迁都于陈。屈原（约前 340–前 278）时已被放逐于江南，闻郢都陷落，作《哀郢》《怀沙》，自沉于汨罗江。他是中国第一位留下姓名的伟大诗人，《离骚》《九歌》《天问》开创了「楚辞」一体，「路漫漫其修远兮，吾将上下而求索」成为士人精神的原型。
 sources:

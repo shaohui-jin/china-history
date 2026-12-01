@@ -11,7 +11,9 @@ polityIds:
   - han
 categories:
   - culture
-participants: []
+participants:
+  - personId: han-sima-qian
+    role: leader
 significance: 5
 summary: 司马迁继父司马谈之志，于太初元年（前 104）始撰《史记》，经李陵之祸受宫刑，忍辱续作，至征和二年（前 91）前后成书，凡一百三十篇。全书分本纪十二、表十、书八、世家三十、列传七十，「究天人之际，通古今之变，成一家之言」，是中国第一部纪传体通史，所创体例为此后二十四史所沿用。
 sources:

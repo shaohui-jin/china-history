@@ -11,7 +11,9 @@ polityIds:
   - tang
 categories:
   - institution
-participants: []
+participants:
+  - personId: tang-yang-yan
+    role: participant
 significance: 5
 summary: 两税法（780）确立了「上供、送使、留州」的财政三分制，把地方留成合法化。至元和初，李吉甫《元和国计簿》统计：全国四十八镇、二百九十五州，其中十五道七十一州「不申户口」，中央的赋税只能倚办于东南八道四十九州、一百四十四万户，「比量天宝供税之户，则四分有一」。这一财政格局，是唐后期「中央弱、藩镇强」的物质基础，也造成了经济重心南移的加速。
 sources:

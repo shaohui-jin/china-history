@@ -11,7 +11,11 @@ polityIds:
   - tang
 categories:
   - institution
-participants: []
+participants:
+  - personId: tang-an-lushan
+    role: participant
+  - personId: tang-yang-guozhong
+    role: participant
 significance: 4
 summary: 开元年间府兵废止后，边镇改用募兵（长征健儿）。天宝元年（742），全国设十节度使，总兵力四十九万，其中安禄山一人领范阳、平卢、河东三镇，兵近二十万。节度使集军权、财权、行政权于一身，「赏罚自出」，形成对中央的压倒性优势。这一「外重内轻」的格局，是安史之乱（755）的制度根源。
 sources:

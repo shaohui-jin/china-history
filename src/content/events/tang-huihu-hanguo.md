@@ -10,7 +10,9 @@ polityIds:
   - tang
 categories:
   - political
-participants: []
+participants:
+  - personId: tang-shi-chaoyi
+    role: participant
 significance: 4
 summary: 天宝三载（744），骨力裴罗联合葛逻禄、拔悉密攻灭后突厥，自称骨咄禄毗伽阙可汗，建立回纥（后改称回鹘）汗国，「东极室韦，西金山，南控大漠」。安史之乱中回纥两次出兵助唐，唐以绢帛市马为报。开成五年（840），内乱、疫病、大雪与黠戛斯十万骑的进攻同时降临，汗国崩溃，「诸部溃散」，南下的乌介可汗部众后为唐所破。回鹘汗国历九十七年。
 sources:

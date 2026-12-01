@@ -11,7 +11,9 @@ polityIds:
   - sui
 categories:
   - institution
-participants: []
+participants:
+  - personId: sui-yang-su
+    role: participant
 significance: 4
 summary: 开皇元年（581），隋文帝命高颎、郑译、杨素、裴政等更定新律，开皇三年（583）颁行。《开皇律》十二卷五百条，废除枭首、轘裂、鞭刑等酷刑，「除死罪八十一条，流罪一百五十四条，徒杖等千余条」，「刑网简要，疏而不失」。其十二篇的篇目与体例为此后的《唐律》所全盘继承，是中华法系形成的关键环节。
 sources:

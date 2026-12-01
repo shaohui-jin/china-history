@@ -10,7 +10,11 @@ polityIds:
   - zhanguo
 categories:
   - military
-participants: []
+participants:
+  - personId: zhanguo-tian-dan
+    role: leader
+  - personId: zhanguo-yueyi-ren
+    role: participant
 significance: 4
 summary: 燕将乐毅伐齐（前 284），下齐七十余城，唯莒与即墨不下。即墨守将战死，众人推田单为将。田单以反间计使燕惠王以骑劫代乐毅，又诈称「齐人所惧，唯恐燕军掘吾城外冢墓」，激怒齐人；再诈降麻痹燕军。前 279 年，田单收城中千余牛，「束兵刃于其角，而灌脂束苇于尾」，夜纵火牛，「壮士五千人随其后」，大破燕军，杀骑劫，尽复齐七十余城。
 sources:

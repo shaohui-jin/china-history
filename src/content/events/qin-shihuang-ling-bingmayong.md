@@ -11,7 +11,9 @@ polityIds:
   - qin
 categories:
   - culture
-participants: []
+participants:
+  - personId: qin-shihuang
+    role: leader
 significance: 5
 summary: 始皇即位之初即「穿治郦山」，统一后「天下徒送诣七十余万人」续修，至秦亡（前 208 前后）尚未完全竣工。地宫「穿三泉，下铜而致椁」，「以水银为百川江河大海」，「上具天文，下具地理」。1974 年，陵东侧的兵马俑坑被发现；1980 年，陵西侧出土铜车马。1987 年，秦始皇陵及兵马俑坑列入世界文化遗产。
 sources:

@@ -10,7 +10,9 @@ polityIds:
   - chunqiu
 categories:
   - military
-participants: []
+participants:
+  - personId: chunqiu-wuzixu
+    role: participant
 significance: 4
 summary: 定公四年（前 506）冬，吴王阖庐联合唐、蔡之师伐楚。吴军「舍舟于淮汭，自豫章与楚夹汉」，在柏举（今湖北麻城东北）与楚军决战。阖庐之弟夫概王以「臣义而行，不待命」为由，率五千人先击楚令尹子常之卒，楚师乱，吴军大败之。「五战，楚五败」，楚昭王出奔，吴兵遂入郢（今湖北江陵）。楚国几乎灭国，赖申包胥哭秦庭求救，秦出兵，吴才退。
 sources:

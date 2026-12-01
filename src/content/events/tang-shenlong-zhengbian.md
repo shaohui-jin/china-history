@@ -10,7 +10,11 @@ polityIds:
   - tang
 categories:
   - political
-participants: []
+participants:
+  - personId: tang-wu-zetian
+    role: participant
+  - personId: tang-xuanzong
+    role: participant
 significance: 4
 summary: 神龙元年（705）正月，张柬之、崔玄暐、桓彦范、敬晖、袁恕己五人联合羽林兵，以诛张易之、张昌宗为名入宫，逼武则天退位。中宗李显复位，恢复唐国号。武周历十五年而终，李唐复辟。但中宗复位后，韦后与武三思专权，五年后李隆基发动唐隆政变，才真正终结武韦集团。
 sources:

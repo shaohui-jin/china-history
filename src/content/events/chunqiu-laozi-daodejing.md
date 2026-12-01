@@ -12,7 +12,9 @@ polityIds:
   - chunqiu
 categories:
   - culture
-participants: []
+participants:
+  - personId: chunqiu-laozi
+    role: leader
 significance: 5
 summary: 相传老子（李耳，字聃，周守藏室之史）「见周之衰，乃遂去」，至函谷关，关令尹喜请其著书，「于是老子乃著书上下篇，言道德之意五千余言而去，莫知其所终」。今本《道德经》八十一章，五千余言，以「道」为核心，「道可道，非常道」，主张「无为」「柔弱胜刚强」「反者道之动」。1993 年郭店楚简本（约前 300）与 1973 年马王堆帛书本的出土，使此书的成书过程逐渐清晰。
 sources:

@@ -11,7 +11,9 @@ polityIds:
   - han
 categories:
   - institution
-participants: []
+participants:
+  - personId: han-dong-zhongshu
+    role: participant
 significance: 4
 summary: 元光元年（前 134），汉武帝「初令郡国举孝廉各一人」，岁举孝廉成为常制，察举制由此确立。此前已有「贤良方正」的特科（董仲舒的「天人三策」即由此出），此后又有「茂才」「明经」「明法」等科目。察举以「德行」与「才能」为标准，由地方长官荐举，经朝廷考核后授官，是两汉选官的主渠道，也是后世科举制的先声。
 sources:

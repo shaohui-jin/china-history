@@ -12,7 +12,9 @@ polityIds:
   - xianqin
 categories:
   - institution
-participants: []
+participants:
+  - personId: xianqin-zhouxuan
+    role: participant
 significance: 3
 summary: 周宣王即位（前 827），「不籍千亩」——废除了天子亲耕籍田的仪式。虢文公谏曰「夫民之大事在农，上帝之粢盛于是乎出」，指出籍田是「以农事为政教之本」的仪式，废之则「匮神乏祀而困民之财」。「王弗听」。这一事件与「料民于太原」（前 788）并称，被视为西周礼制与民政崩坏的两个标志，也说明「宣王中兴」只是军事上的短暂振作，制度上已在解体。
 sources:

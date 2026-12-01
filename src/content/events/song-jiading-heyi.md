@@ -11,6 +11,9 @@ polityIds:
   - jin
 categories:
   - political
+participants:
+  - personId: song-shi-miyuan
+    role: leader
 significance: 3
 summary: 开禧北伐失败后，宋廷杀韩侂胄函首送金。嘉定元年（1208）和议成：「宋岁输金犒军银三百万两，仍称侄。」岁币由二十万增至三十万，两国关系由「叔侄」降为「伯侄」。这是宋金之间最后一个和议，也是最屈辱的一个。
 sources:

@@ -10,7 +10,11 @@ polityIds:
   - chunqiu
 categories:
   - institution
-participants: []
+participants:
+  - personId: chunqiu-guan-zhong
+    role: leader
+  - personId: chunqiu-qihuan
+    role: participant
 significance: 5
 summary: 齐桓公元年（前 685），管仲相齐，推行全面改革：「叁其国而伍其鄙」，分国为士农工商二十一乡，分鄙为五属，使民各安其业；「作内政而寄军令」，寓兵于农；「相地而衰征」，按土地肥瘠分等征税；设「轻重」之法，由国家调控粮价与盐铁。四十年间，齐「九合诸侯，一匡天下」，成春秋首霸。管仲之制，为此后各国的变法提供了范式。
 sources:

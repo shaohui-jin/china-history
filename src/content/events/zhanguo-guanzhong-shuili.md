@@ -12,7 +12,9 @@ polityIds:
   - zhanguo
 categories:
   - science
-participants: []
+participants:
+  - personId: zhanguo-shang-yang
+    role: participant
 significance: 3
 summary: 郑国渠（前 246）之前，关中已依托泾、渭水系进行灌溉，但缺乏系统的大型渠堰；同期各国皆有大型水利：魏开鸿沟「以通宋、郑、陈、蔡、曹、卫」，楚通汉水云梦，吴通三江五湖，齐通淄济，蜀有李冰凿离碓。「此渠皆可行舟，有余则用溉浸，百姓飨其利」。这一全国性的水利浪潮，为秦的郑国渠提供了技术积累；而关中的水利系统化，则是郑国渠与白渠（前 95）这两项工程的产物。
 sources:

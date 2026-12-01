@@ -10,7 +10,11 @@ polityIds:
   - zhanguo
 categories:
   - military
-participants: []
+participants:
+  - personId: zhanguo-sunbin
+    role: leader
+  - personId: zhanguo-qiwei
+    role: participant
 significance: 4
 summary: 周显王二十八年（前 341），魏伐韩，齐以田忌为将、孙膑为师救韩，直趋大梁。孙膑用「减灶」之计，令齐军入魏地第一日筑十万灶，次日五万，三日三万，制造士卒逃亡的假象。庞涓大喜，弃步军，率轻锐倍道追击，夜至马陵（今山东郯城一带）险道。齐军万弩齐发，魏军大乱，庞涓自刭，曰「遂成竖子之名」。齐军「尽破其军，虏魏太子申以归」。魏国霸权至此终结。
 sources:

@@ -12,7 +12,9 @@ polityIds:
   - xianqin
 categories:
   - military
-participants: []
+participants:
+  - personId: xianqin-wuding
+    role: participant
 significance: 3
 summary: 商王武丁（高宗）时期，商与西北的「鬼方」长期交战。《周易·既济》九三爻辞记「高宗伐鬼方，三年克之」，其《象传》释为「三年克之，惫也」——历时三年才取胜，国力疲惫。武丁时期的甲骨卜辞中亦有大量「伐鬼方」的记载。此役与武丁对土方、羌方、人方的征伐，共同构成「武丁中兴」的军事基础，也奠定了商朝后期的疆域格局。
 sources:

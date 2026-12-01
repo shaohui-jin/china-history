@@ -11,7 +11,9 @@ polityIds:
   - han
 categories:
   - political
-participants: []
+participants:
+  - personId: han-zhang-qian
+    role: leader
 significance: 5
 summary: 建元三年（前 138），张骞奉使西行，欲联合月氏夹击匈奴，历十三年方归，「身所至者，大宛、大月氏、大夏、康居」。此后汉连年遣使西域，元狩四年（前 119）霍去病取河西，设四郡；元鼎二年（前 115）张骞再使乌孙；神爵二年（前 60）汉设西域都护府。横贯欧亚的商道由此贯通，中国的丝绸经此西运，十九世纪德国地理学家李希霍芬称之为「丝绸之路」。
 sources:

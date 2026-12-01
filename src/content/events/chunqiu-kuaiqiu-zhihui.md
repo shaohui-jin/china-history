@@ -10,7 +10,11 @@ polityIds:
   - chunqiu
 categories:
   - political
-participants: []
+participants:
+  - personId: chunqiu-qihuan
+    role: leader
+  - personId: chunqiu-guan-zhong
+    role: participant
 significance: 4
 summary: 僖公九年（前 651）夏，齐桓公与鲁、宋、卫、郑、许、曹等国之君会于葵丘（今河南兰考），「寻盟，且修好」。盟约的内容包括「无障谷，无贮粟，无易树子，无以妾为妻」等。周襄王派宰孔赐祭肉，特准桓公「无下拜」，桓公坚持下拜，以「尊王」的姿态维系霸业的合法性。这是齐桓公霸业（前 679–前 643）的顶点。
 sources:

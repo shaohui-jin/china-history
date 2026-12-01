@@ -10,7 +10,9 @@ polityIds:
   - tang
 categories:
   - institution
-participants: []
+participants:
+  - personId: tang-zhangsun-wuji
+    role: participant
 significance: 5
 summary: 永徽三年（652），长孙无忌奉诏撰《律疏》，次年颁行天下，与《永徽律》合为一体，即今本《唐律疏议》三十卷。它把「律」与「疏议」并列为同等法律效力的官方文本，疏议中的法理阐释可直接用于断案。全书十二篇五百条，以「德礼为政教之本，刑罚为政教之用」为纲，是中国现存最早、最完整的封建法典，也是东亚各国法律的母本。
 sources:

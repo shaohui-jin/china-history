@@ -11,7 +11,11 @@ polityIds:
   - qin
 categories:
   - institution
-participants: []
+participants:
+  - personId: qin-shihuang
+    role: leader
+  - personId: qin-li-si
+    role: participant
 significance: 5
 summary: 秦统一后，推行三项技术标准化：一、书同文——李斯奏请「罢其不与秦文合者」，以秦的小篆为标准，李斯作《仓颉篇》、赵高作《爰历篇》、胡毋敬作《博学篇》为范本；二、车同轨——统一车轨的宽度，使车辆能在全国的道路上通行；三、统一度量衡——「一法度衡石丈尺」，以秦制为标准，颁行全国。这三项措施与郡县制共同构成秦帝国的制度基础。
 sources:

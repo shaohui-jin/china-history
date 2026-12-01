@@ -11,7 +11,9 @@ polityIds:
   - tang
 categories:
   - institution
-participants: []
+participants:
+  - personId: tang-yang-yan
+    role: participant
 significance: 4
 summary: 唐初的均田制以「计口授田」为核心，但它从一开始就面临一个硬约束：可授之田不足。杜佑据天宝年间的统计指出，按户口计算应有田一千四百余万顷，而全国实有不过此数，其中「王公百官及富家兼并之家，所占已多」。人口增殖、土地兼并、户籍失实三者叠加，均田制在开元天宝之际名存实亡，最终由两税法（780）取代其财政职能。
 sources:

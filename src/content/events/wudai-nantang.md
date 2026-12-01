@@ -11,6 +11,9 @@ polityIds:
 categories:
   - political
   - culture
+participants:
+  - personId: song-li-yu
+    role: victim
 significance: 4
 summary: 李昪原为杨行密养子，「后冒姓李氏，建国号唐」，史称南唐，都金陵。中主李璟、后主李煜相继，词学极盛。开宝八年（975）宋军攻破金陵，李煜降，南唐亡。李煜的词成为亡国之痛的千古绝唱。
 sources:

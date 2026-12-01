@@ -12,7 +12,9 @@ polityIds:
   - xianqin
 categories:
   - military
-participants: []
+participants:
+  - personId: xianqin-zhouwu
+    role: participant
 significance: 3
 summary: 商末，帝辛（纣）大举征伐东夷（今山东、苏北、皖北一带）。据《左传》，「商纣为黎之蒐，东夷叛之」；甲骨卜辞中亦有「王征人方」的记载，历时约一年之久。战争使商的力量深入东南，但也消耗了大量国力，且商军主力滞留东方，西线空虚。周武王伐纣时，商只能临时武装奴隶应战，牧野一战而亡。这一「东夷之胜」与「牧野之败」的因果，是先秦史上常被引述的教训。
 sources:

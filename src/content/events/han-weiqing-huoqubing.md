@@ -11,7 +11,13 @@ polityIds:
   - xiongnu
 categories:
   - military
-participants: []
+participants:
+  - personId: han-wei-qing
+    role: leader
+  - personId: han-huo-qubing
+    role: leader
+  - personId: han-li-guang
+    role: participant
 significance: 4
 summary: 元朔二年（前 127）至元狩四年（前 119），汉武帝以卫青、霍去病为将，连续发动河南之战、河西之战、漠北之战。卫青收复河南地（今河套），霍去病两出河西，「开河西酒泉之地」，元狩四年二人分道出塞，卫青围单于于漠北，霍去病封狼居胥。九年间斩捕匈奴首虏十余万级，汉匈攻守之势就此逆转。
 sources:

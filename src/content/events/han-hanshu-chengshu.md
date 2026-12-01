@@ -11,7 +11,9 @@ polityIds:
   - han
 categories:
   - culture
-participants: []
+participants:
+  - personId: han-ban-gu
+    role: leader
 significance: 4
 summary: 班固继父班彪之业，于永平年间（58–75）始撰《汉书》，至建初年间（76–84）基本完成，凡百篇。全书「起于高祖，终于孝平王莽之诛」，记西汉二百三十年史事，是中国第一部纪传体断代史。班固改《史记》的「书」为「志」、废「世家」入「列传」，又首创《地理志》《艺文志》《五行志》，为此后的正史确立了「断代」的体例。
 sources:

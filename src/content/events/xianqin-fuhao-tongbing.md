@@ -12,7 +12,9 @@ polityIds:
   - xianqin
 categories:
   - military
-participants: []
+participants:
+  - personId: xianqin-wuding
+    role: participant
 significance: 3
 summary: 妇好是商王武丁的配偶之一。武丁时期的甲骨卜辞记她多次率军征伐：伐土方、伐羌方、伐巴方，「登妇好三千，登旅万，呼伐羌」——一次征调兵力达一万三千人；又有「妇好其比沚瞂伐巴方，王自东深伐，戎陷于妇好位」——记她与武丁配合设伏。1976 年，殷墟小屯西北发掘出妇好墓，随葬品一千九百二十八件，青铜器四百六十八件，内有「司母辛」大方鼎与大量兵器，与卜辞记载相印证，是中国考古史上最重要的发现之一。
 sources:

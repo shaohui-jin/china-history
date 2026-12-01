@@ -11,7 +11,11 @@ polityIds:
   - qin
 categories:
   - institution
-participants: []
+participants:
+  - personId: qin-shihuang
+    role: leader
+  - personId: qin-li-si
+    role: participant
 significance: 5
 summary: 秦始皇二十六年（前 221），秦统一六国后，丞相王绾等请封诸子为王，廷尉李斯反对，主张「置诸侯不便」。始皇采纳李斯之议，「分天下以为三十六郡，郡置守、尉、监」，不立尺土之封。此后又南平百越、北逐匈奴，增置郡县，至秦末有四十余郡。郡县制以官僚取代世袭封君，是中国地方行政制度的根本转折，为此后两千年所沿用。
 sources:

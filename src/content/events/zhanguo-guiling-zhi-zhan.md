@@ -10,7 +10,11 @@ polityIds:
   - zhanguo
 categories:
   - military
-participants: []
+participants:
+  - personId: zhanguo-sunbin
+    role: leader
+  - personId: zhanguo-qiwei
+    role: participant
 significance: 4
 summary: 周显王十六年（前 353），魏伐赵，围邯郸，赵求救于齐。齐威王以田忌为将、孙膑为师。孙膑不赴邯郸，主张「批亢捣虚」，「引兵疾走大梁，据其街路，冲其方虚」，迫使魏军释赵自救。齐军于桂陵（今河南长垣西北）大破魏军，擒庞涓（一说仅擒其太子申），是为「围魏救赵」。
 sources:

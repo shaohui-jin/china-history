@@ -10,6 +10,9 @@ polityIds:
   - yuan
 categories:
   - culture
+participants:
+  - personId: yuan-zhao-meng-fu
+    role: leader
 significance: 4
 summary: 赵孟頫为宋宗室而仕元，官至翰林学士承旨。其书「篆籀分隶真行草无不冠绝古今」，其画主张「作画贵有古意」，以复古为革新，扭转南宋院画末流。元代文人画的基调由他确立，此后元四家皆受其影响。
 sources:

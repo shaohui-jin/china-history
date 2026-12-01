@@ -11,6 +11,9 @@ polityIds:
 categories:
   - science
   - institution
+participants:
+  - personId: ming-xu-guangqi
+    role: leader
 significance: 4
 summary: 徐光启（1562–1633）著《农政全书》六十卷，分农本、田制、农事、水利、农器、树艺、蚕桑、种植、牧养、制造、荒政十二目。「荒政」一目占全书近三分之一，与其亲历的万历崇祯大旱有关。书中还收录与熊三拔合译的《泰西水法》，是明代引进西方水利技术的记录。
 sources:

@@ -11,6 +11,11 @@ polityIds:
 categories:
   - culture
   - science
+participants:
+  - personId: ming-li-ma-dou
+    role: leader
+  - personId: ming-xu-guangqi
+    role: participant
 significance: 4
 summary: 意大利耶稣会士利玛窦 1582 年抵澳门，1583 年入肇庆，此后经韶州、南昌、南京，1601 年至北京，1610 年卒于北京。他「其言天文历数，皆中国前此所未有」，与徐光启合译《几何原本》，引入世界地图、天文仪器与西方数学，是中西文化交流的开端。
 sources:

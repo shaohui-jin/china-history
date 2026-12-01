@@ -10,6 +10,9 @@ polityIds:
   - yuan
 categories:
   - culture
+participants:
+  - personId: yuan-guan-hanqing
+    role: leader
 significance: 4
 summary: 元曲分杂剧与散曲，以大都、杭州为中心兴盛。关汉卿作《窦娥冤》《救风尘》等六十余种，马致远、白朴、郑光祖并称「元曲四大家」。曲需合律，周德清《中原音韵》为北曲确立语音标准 —— 「平分二义，入派三声」，入声自此消失。
 sources:

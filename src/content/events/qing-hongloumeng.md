@@ -10,6 +10,9 @@ polityIds:
   - qing
 categories:
   - culture
+participants:
+  - personId: qing-cao-xueqin
+    role: leader
 significance: 4
 summary: 曹雪芹（约 1715–1763）著《红楼梦》八十回，一名《石头记》，以抄本形式流传。乾隆五十六年（1791）程伟元、高鹗以活字排印一百二十回本（「程甲本」），后四十回一般认为系高鹗续补。这是中国古典小说的巅峰，也是清代社会的一份精细记录。
 sources:

@@ -11,6 +11,9 @@ polityIds:
 categories:
   - science
   - culture
+participants:
+  - personId: song-shen-kuo
+    role: leader
 significance: 4
 summary: 沈括晚年居润州梦溪园，撰《梦溪笔谈》二十六卷，分十七门。书中首载毕昇活字印刷，记指南针「常微偏东」的地磁偏角，提出「隙积术」「会圆术」，并记录石油、化石等。李约瑟称其为「中国科学史上的坐标」。
 sources:

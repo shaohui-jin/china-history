@@ -11,6 +11,11 @@ polityIds:
 categories:
   - science
   - culture
+participants:
+  - personId: song-bi-sheng
+    role: leader
+  - personId: song-shen-kuo
+    role: participant
 significance: 4
 summary: 庆历年间（1041–1048）毕昇创胶泥活字，沈括《梦溪笔谈》详记其法。此后又有木活字（王祯，1298）、锡活字等。但活字在宋代并未普及，现存宋版书皆为雕版。活字印刷的真正推广要到明清，其对欧洲活字的影响亦无直接证据。
 sources:

@@ -10,7 +10,9 @@ polityIds:
   - chunqiu
 categories:
   - military
-participants: []
+participants:
+  - personId: chunqiu-chuzhuangwang
+    role: leader
 significance: 4
 summary: 宣公十二年（前 597），楚庄王围郑，晋国以荀林父为中军帅救郑。晋军至邲（今河南荥阳东北），闻郑已降楚，主帅荀林父欲退，中军佐先縠不听命，「以中军佐济」，擅自渡河，全军被迫跟进。楚军「车驰卒奔」突袭，晋军大溃，「中军、下军争舟，舟中之指可掬也」。此役晋国霸业中断，楚庄王遂成霸主。
 sources:

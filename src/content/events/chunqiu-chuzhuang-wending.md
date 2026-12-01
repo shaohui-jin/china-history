@@ -10,7 +10,9 @@ polityIds:
   - chunqiu
 categories:
   - political
-participants: []
+participants:
+  - personId: chunqiu-chuzhuangwang
+    role: leader
 significance: 4
 summary: 宣公三年（前 606），楚庄王伐陆浑之戎，「遂至于雒，观兵于周疆」。周定王使王孙满劳之。庄王「问鼎之大小轻重」，王孙满对曰「在德不在鼎」，「周德虽衰，天命未改，鼎之轻重，未可问也」。庄王乃归。这是「问鼎中原」一语的出处，标志着楚的势力已推进至中原，也标志着「霸主」的政治表达从「尊王」转向了「觊觎王权」。
 sources:
